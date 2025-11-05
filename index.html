@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Rock Paper Scissors Game</title>
+  </head>
+  <body>
+    <h1>Rock Paper Scissors</h1>
+
+    <div class="choices">
+      <div class="choice" id="rock">
+        <div class="img-container">
+          <img src="./images/rock.png" alt="Rock" />
+        </div>
+        <span class="choice-label">Rock</span>
+      </div>
+
+      <div class="choice" id="paper">
+        <div class="img-container">
+          <img src="./images/paper.png" alt="Paper" />
+        </div>
+        <span class="choice-label">Paper</span>
+      </div>
+
+      <div class="choice" id="scissors">
+        <div class="img-container">
+          <img src="./images/scissors.png" alt="Scissors" />
+        </div>
+        <span class="choice-label">Scissors</span>
+      </div>
+    </div>
+
+    <div class="score-board">
+      <div class="score" id="user-score-container">
+        <p id="user-score">0</p>
+        <p>You</p>
+      </div>
+
+      <div class="score" id="comp-score-container">
+        <p id="comp-score">0</p>
+        <p>Comp</p>
+      </div>
+    </div>
+
+    <div class="msg-container">
+      <p id="msg">Play Your Move</p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
